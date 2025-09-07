@@ -177,3 +177,5 @@ This combination of structured reasoning, powerful retrieval, and an intuitive u
 Edit the documents and the codebase to create your own personalized assistant.
 
 ---
+#   n y a y a - g p t  
+ 
